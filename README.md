@@ -4,8 +4,9 @@
 
 - сам расшифровывает речь (Whisper) и режет паузы, вдохи и повторные дубли;
 - делает минималистичные белые субтитры по 1–2 слова;
-- добавляет графику на белой бумаге с сеткой: разделённый экран со списком, переход сеткой 3×3, инфографику, «сеть референсов», финальную фразу за спиной автора;
-- делает саунд-дизайн: музыка и звуковые эффекты на каждое движение;
+- добавляет графику на сетке — светлая тема или тёмно-синяя с янтарным акцентом: разделённый экран со списком, полноэкранные вставки (инфографика, схемы), переход сеткой 3×3, текст за спиной автора;
+- покраска «кругом из центра», Reels 1080×1920 с учётом безопасной зоны Instagram;
+- делает саунд-дизайн: музыка и глубокие звуковые эффекты на каждое движение;
 - показывает скрины до рендера и проверяет готовый ролик расшифровкой.
 
 ## Установка
@@ -17,10 +18,10 @@
 ## Что понадобится
 
 - Исходник видео (и, если есть, отдельный чистый звук).
-- Свои шрифты: жирный гротеск для субтитров и узкий шрифт для заголовков.
+- Свои шрифты: жирный гротеск для субтитров, узкий шрифт для надписей за спиной и шрифт заголовков вставок (в оригинале — Heading Now).
 - Своя музыка и звуковые эффекты (whoosh, клики, тики, pop).
 - Claude с доступом к выполнению кода и сети (для установки Whisper).
 
 ---
 
-**English:** A Claude skill for editing talking-head videos in a clean editorial style: Whisper-based cuts (no pauses or retakes), minimal white captions, grid-paper motion graphics, sound design. Download `talking-head-edit-style.zip` and upload it in Claude's skills settings.
+**English:** A Claude skill for editing talking-head videos in a clean editorial style: Whisper-based cuts (no pauses or retakes), minimal white captions, grid motion graphics (light or dark-navy theme), Reels safe zone, text behind the speaker, deep sound design. Download `talking-head-edit-style.zip` and upload it in Claude's skills settings.
